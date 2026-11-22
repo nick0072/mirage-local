@@ -1,0 +1,5 @@
+*.cact binary
+*.dll binary
+*.whl binary
+LICENSE -text
+licenses/** -text
